@@ -1,0 +1,88 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: worker-agent
+  namespace: docs-agent-demo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: worker-agent
+  template:
+    metadata:
+      labels:
+        app: worker-agent
+    spec:
+      containers:
+        - name: worker-agent
+          image: simple-worker-agent:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8001
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8001
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8001
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: worker-agent
+  namespace: docs-agent-demo
+spec:
+  selector:
+    app: worker-agent
+  ports:
+    - name: http
+      port: 8001
+      targetPort: 8001
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: router-agent
+  namespace: docs-agent-demo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: router-agent
+  template:
+    metadata:
+      labels:
+        app: router-agent
+    spec:
+      containers:
+        - name: router-agent
+          image: simple-router-agent:latest
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: WORKER_URL
+              value: http://worker-agent.docs-agent-demo.svc.cluster.local:8001/process
+          ports:
+            - containerPort: 8000
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 8000
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8000
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: router-agent
+  namespace: docs-agent-demo
+spec:
+  selector:
+    app: router-agent
+  ports:
+    - name: http
+      port: 8000
+      targetPort: 8000

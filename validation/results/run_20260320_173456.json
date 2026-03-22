@@ -1,0 +1,793 @@
+{
+  "timestamp": "2026-03-20T17:34:56.277586",
+  "total_questions": 20,
+  "correct_retrievals": 17,
+  "overall_precision_at_k": 0.85,
+  "top_k": 5,
+  "precision_by_file_type": {
+    "md": 1.0,
+    "yaml": 0.5714285714285714
+  },
+  "per_question_results": [
+    {
+      "question": "How do I install Kubeflow on a Kubernetes cluster?",
+      "expected_source": "started/installing-kubeflow",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.7802013754844666,
+          "source": "https://www.kubeflow.org/docs/started/installing-kubeflow/",
+          "text_preview": "Page: Installing Kubeflow | Source: https://www.kubeflow.org/docs/started/installing-kubeflow/\nInstallation Methods\n\nYou can install Kubeflow using one of these methods:\nKubeflow Projects\nKubeflow AI "
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7657470703125,
+          "source": "https://www.kubeflow.org/docs/started/installing-kubeflow/",
+          "text_preview": "Page: Installing Kubeflow | Source: https://www.kubeflow.org/docs/started/installing-kubeflow/\nKubeflow Manifests\n\nThe Kubeflow manifests are a collection of community maintained manifests to install "
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7443714141845703,
+          "source": "https://www.kubeflow.org/docs/started/architecture/",
+          "text_preview": "Page: Architecture | Source: https://www.kubeflow.org/docs/started/architecture/\nNext steps\n\nFollow \nInstalling Kubeflow\n to set up your environment and install Kubeflow."
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7319706082344055,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/legacy-v1/installation/",
+          "text_preview": "Page: Installation | Source: https://www.kubeflow.org/docs/components/pipelines/legacy-v1/installation/\nIntroduction\n\n# Installation\n\nOptions for installing Kubeflow Pipelines"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7310615181922913,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/legacy-v1/installation/standalone-deployment/",
+          "text_preview": "Page: Standalone Deployment | Source: https://www.kubeflow.org/docs/components/pipelines/legacy-v1/installation/standalone-deployment/\nDownload and install kubectl\n\nDownload and install kubectl by fol"
+        }
+      ]
+    },
+    {
+      "question": "What is Kubeflow Pipelines and how does it work?",
+      "expected_source": "components/pipelines",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.8289390802383423,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/legacy-v1/introduction/",
+          "text_preview": "Page: Introduction | Source: https://www.kubeflow.org/docs/components/pipelines/legacy-v1/introduction/\nIntroduction\n\n# Introduction\n\nAn introduction to the goals and main concepts of Kubeflow Pipelin"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8219724297523499,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/overview/",
+          "text_preview": "Page: Overview | Source: https://www.kubeflow.org/docs/components/pipelines/overview/\nWhat is a pipeline?\n\nA \npipeline\n is a definition of a workflow that composes one or more \ncomponents\n together to"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8051869869232178,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/getting-started/",
+          "text_preview": "Page: Getting started | Source: https://www.kubeflow.org/docs/components/pipelines/getting-started/\nFeedback\n\nWas this page helpful?\nYes\n\nNo\nThank you for your feedback!\nWe're sorry this page wasn't h"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8026109933853149,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/legacy-v1/introduction/",
+          "text_preview": "Page: Introduction | Source: https://www.kubeflow.org/docs/components/pipelines/legacy-v1/introduction/\nWhat is a pipeline?\n\nA \npipeline\n is a description of an ML workflow, including all of the compo"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7977708578109741,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/legacy-v1/tutorials/api-pipelines/",
+          "text_preview": "Page: Experiment with the Kubeflow Pipelines API | Source: https://www.kubeflow.org/docs/components/pipelines/legacy-v1/tutorials/api-pipelines/\nIntroduction\n\n# Experiment with the Kubeflow Pipelines "
+        }
+      ]
+    },
+    {
+      "question": "How do I create a KFP v2 component with Python?",
+      "expected_source": "pipelines/user-guides/components/lightweight-python-components",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 5,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.6542710065841675,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/user-guides/components/notebook-component/",
+          "text_preview": "Page: Notebook Python Components | Source: https://www.kubeflow.org/docs/components/pipelines/user-guides/components/notebook-component/\ninstall_kfp_package\n\n`install_kfp_package`\n can be used togethe"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.6498293876647949,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/legacy-v1/sdk/python-function-components/",
+          "text_preview": "Page: Building Python function-based components | Source: https://www.kubeflow.org/docs/components/pipelines/legacy-v1/sdk/python-function-components/\nBefore you begin\n\nRun the following command to in"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.6494570374488831,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/cli/",
+          "text_preview": "Page: Use the KFP CLI | Source: https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/cli/\nBuild the component\n\nTo build a containerized Python component, use the following con"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.6490238308906555,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/cli/",
+          "text_preview": "Page: Use the KFP CLI | Source: https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/cli/\nBuild containerized Python components\n\nYou can author \nContainerized Python Component"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.6450218558311462,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/user-guides/components/lightweight-python-components/",
+          "text_preview": "Page: Lightweight Python Components | Source: https://www.kubeflow.org/docs/components/pipelines/user-guides/components/lightweight-python-components/\ninstall_kfp_package\n\n`install_kfp_package`\n can b"
+        }
+      ]
+    },
+    {
+      "question": "What is KServe used for in Kubeflow?",
+      "expected_source": "components/kserve",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.8197621703147888,
+          "source": "https://www.kubeflow.org/docs/components/kserve/introduction/",
+          "text_preview": "Page: Introduction | Source: https://www.kubeflow.org/docs/components/kserve/introduction/\nIntroduction\n\n# Introduction\n\nA brief introduction to KServe"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7812895774841309,
+          "source": "https://www.kubeflow.org/docs/components/kserve/introduction/",
+          "text_preview": "Page: Introduction | Source: https://www.kubeflow.org/docs/components/kserve/introduction/\nFeedback\n\nWas this page helpful?\nYes\n\nNo\nThank you for your feedback!\nWe're sorry this page wasn't helpful.\nI"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7537194490432739,
+          "source": "https://www.kubeflow.org/docs/components/kserve/github/",
+          "text_preview": "Page: GitHub Repository | Source: https://www.kubeflow.org/docs/components/kserve/github/\nIntroduction\n\n# GitHub Repository\n\nLINK | GitHub repository for KServe\nKServe is developed in the \n`kserve/kse"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7319143414497375,
+          "source": "https://www.kubeflow.org/docs/components/kserve/introduction/",
+          "text_preview": "Page: Introduction | Source: https://www.kubeflow.org/docs/components/kserve/introduction/\nHow to use KServe with Kubeflow?\n\nKubeflow provides Kustomize installation files \nin the \n`kubeflow/manifests"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7215958833694458,
+          "source": "https://www.kubeflow.org/docs/components/kserve/webapp/",
+          "text_preview": "Page: Models Web App | Source: https://www.kubeflow.org/docs/components/kserve/webapp/\nArchitecture\n\nThe web app includes the following resources:\nA \n`Deployment`\n for running the backend server, and "
+        }
+      ]
+    },
+    {
+      "question": "How do I configure Katib for hyperparameter tuning?",
+      "expected_source": "components/katib",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.8007028102874756,
+          "source": "https://www.kubeflow.org/docs/components/katib/getting-started/",
+          "text_preview": "Page: Getting Started | Source: https://www.kubeflow.org/docs/components/katib/getting-started/\nNext steps\n\nCheck \nthe Katib UI guide\n to get more information\nabout your Katib Experiments.\nRun Katib h"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7784420251846313,
+          "source": "https://www.kubeflow.org/docs/components/katib/user-guides/hp-tuning/",
+          "text_preview": "Page: Hyperparameter Tuning | Source: https://www.kubeflow.org/docs/components/katib/user-guides/hp-tuning/\nFeedback\n\nWas this page helpful?\nYes\n\nNo\nThank you for your feedback!\nWe're sorry this page "
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7783800959587097,
+          "source": "https://www.kubeflow.org/docs/components/katib/user-guides/katib-ui/",
+          "text_preview": "Page: How to use Katib UI | Source: https://www.kubeflow.org/docs/components/katib/user-guides/katib-ui/\nRunning Hyperparameter Tuning Experiment from Katib UI\n\nYou can submit an hyperparameter tuning"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7715017795562744,
+          "source": "https://www.kubeflow.org/docs/components/katib/user-guides/hp-tuning/configure-experiment/",
+          "text_preview": "Page: How to Configure Experiment | Source: https://www.kubeflow.org/docs/components/katib/user-guides/hp-tuning/configure-experiment/\nIntroduction\n\n# How to Configure Experiment\n\nKatib Experiment spe"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.755958080291748,
+          "source": "https://www.kubeflow.org/docs/components/katib/reference/architecture/",
+          "text_preview": "Page: Katib Architecture | Source: https://www.kubeflow.org/docs/components/katib/reference/architecture/\nKatib Architecture for Hyperparameter Tuning\n\nThis diagram shows how Katib performs Hyperparam"
+        }
+      ]
+    },
+    {
+      "question": "What is the Kubeflow Notebooks component?",
+      "expected_source": "components/notebooks/overview",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 2,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.8322491645812988,
+          "source": "https://www.kubeflow.org/docs/components/notebooks/api-reference/notebook-v1/",
+          "text_preview": "Page: Notebook (v1) | Source: https://www.kubeflow.org/docs/components/notebooks/api-reference/notebook-v1/\nIntroduction\n\n# Notebook (v1)\n\nReference documentation for the \n`v1`\n version of the \n`Noteb"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.815724790096283,
+          "source": "https://www.kubeflow.org/docs/components/notebooks/overview/",
+          "text_preview": "Page: Overview | Source: https://www.kubeflow.org/docs/components/notebooks/overview/\nFeedback\n\nWas this page helpful?\nYes\n\nNo\nThank you for your feedback!\nWe're sorry this page wasn't helpful.\nIf you"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8117949366569519,
+          "source": "https://www.kubeflow.org/docs/components/notebooks/api-reference/notebook-v1/",
+          "text_preview": "Page: Notebook (v1) | Source: https://www.kubeflow.org/docs/components/notebooks/api-reference/notebook-v1/\nNotebookTemplateSpec\n\n(\nAppears on:"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8064183592796326,
+          "source": "https://www.kubeflow.org/docs/components/notebooks/overview/",
+          "text_preview": "Page: Overview | Source: https://www.kubeflow.org/docs/components/notebooks/overview/\nWhat is Kubeflow Notebooks?\n\nKubeflow Notebooks runs interactive development environments for AI, ML, and Data wor"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7878190875053406,
+          "source": "https://www.kubeflow.org/docs/components/notebooks/api-reference/notebook-v1/",
+          "text_preview": "Page: Notebook (v1) | Source: https://www.kubeflow.org/docs/components/notebooks/api-reference/notebook-v1/\nFeedback\n\nWas this page helpful?\nYes\n\nNo\nThank you for your feedback!\nWe're sorry this page "
+        }
+      ]
+    },
+    {
+      "question": "How to set up the central dashboard in Kubeflow?",
+      "expected_source": "components/central-dash",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.8314736485481262,
+          "source": "https://www.kubeflow.org/docs/components/central-dash/overview/",
+          "text_preview": "Page: Overview | Source: https://www.kubeflow.org/docs/components/central-dash/overview/\nNext steps\n\nLearn how to \nAccess the Central Dashboard\n.\nLearn about \nProfiles and Namespaces\n."
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.831311821937561,
+          "source": "https://www.kubeflow.org/docs/components/central-dash/customize/",
+          "text_preview": "Page: Customize the Dashboard | Source: https://www.kubeflow.org/docs/components/central-dash/customize/\nCentral Dashboard ConfigMap\n\nThe Kubeflow Central Dashboard is configured using a Kubernetes \nC"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8311961889266968,
+          "source": "https://www.kubeflow.org/docs/components/central-dash/customize/",
+          "text_preview": "Page: Customize the Dashboard | Source: https://www.kubeflow.org/docs/components/central-dash/customize/\nIntroduction\n\n# Customize the Dashboard\n\nCustomize the Kubeflow Central Dashboard menu items an"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8098639249801636,
+          "source": "https://www.kubeflow.org/docs/components/central-dash/overview/",
+          "text_preview": "Page: Overview | Source: https://www.kubeflow.org/docs/components/central-dash/overview/\nScreenshots\n\nHere is a screenshot of the Kubeflow Central Dashboard:"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7973889112472534,
+          "source": "https://www.kubeflow.org/docs/components/central-dash/access/",
+          "text_preview": "Page: Access the Dashboard | Source: https://www.kubeflow.org/docs/components/central-dash/access/\nNext steps\n\nLearn about \nProfiles and Namespaces\n."
+        }
+      ]
+    },
+    {
+      "question": "What is the Model Registry in Kubeflow?",
+      "expected_source": "components/model-registry",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.8647058010101318,
+          "source": "https://www.kubeflow.org/docs/components/model-registry/reference/architecture/",
+          "text_preview": "Page: Architecture | Source: https://www.kubeflow.org/docs/components/model-registry/reference/architecture/\nSee also\n\nModel Registry \nproject documentation\n."
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8594181537628174,
+          "source": "https://www.kubeflow.org/docs/components/model-registry/overview/",
+          "text_preview": "Page: Overview | Source: https://www.kubeflow.org/docs/components/model-registry/overview/\nNext steps\n\nFollow the \ninstallation guide\n to set up Model Registry\nRun some examples following the \ngetting"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.857890784740448,
+          "source": "https://www.kubeflow.org/docs/components/model-registry/overview/",
+          "text_preview": "Page: Overview | Source: https://www.kubeflow.org/docs/components/model-registry/overview/\nIntroduction\n\n# Overview\n\nAn overview for Kubeflow Model Registry"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8474342823028564,
+          "source": "https://www.kubeflow.org/docs/components/model-registry/installation/",
+          "text_preview": "Page: Installation | Source: https://www.kubeflow.org/docs/components/model-registry/installation/\nNext steps\n\nFollow the \nGetting Started\n guide to learn how to use Model Registry."
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.846081554889679,
+          "source": "https://www.kubeflow.org/docs/components/model-registry/reference/architecture/",
+          "text_preview": "Page: Architecture | Source: https://www.kubeflow.org/docs/components/model-registry/reference/architecture/\nIntroduction\n\n# Architecture\n\nReference documentation for the Kubeflow Model Registry"
+        }
+      ]
+    },
+    {
+      "question": "How does Istio integration work in Kubeflow?",
+      "expected_source": "common/istio",
+      "file_type": "yaml",
+      "correct_found": false,
+      "rank": -1,
+      "retrieved_chunks": [
+        {
+          "collection": "code_collection",
+          "distance": 0.7623657584190369,
+          "source": "experimental/helm/charts/katib/ci/values-enterprise.yaml",
+          "text_preview": "# Istio integration\nistio:\n  enabled: true\n  \n  authorizationPolicy:\n    enabled: true\n    action: ALLOW\n    rules:\n      - from:\n          - source:\n              principals: [\"cluster.local/ns/istio"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7483533024787903,
+          "source": "https://www.kubeflow.org/events/gsoc-2024/",
+          "text_preview": "Page: Google Summer of Code 2024 | Source: https://www.kubeflow.org/events/gsoc-2024/\nProject 2: Rootless Kubeflow Container Images (Istio Ambient Mesh)\n\nKubeflow uses Istio as a service mesh, which b"
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.7370506525039673,
+          "source": "experimental/helm/charts/model-registry/values.yaml",
+          "text_preview": "# Istio service mesh configuration\nistio:\n  # -- Enable Istio integration\n  enabled: false\n  \n  gateway:\n    # -- Enable Istio Gateway\n    enabled: false\n    # -- Gateway name\n    name: \"kubeflow-gate"
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.7268964648246765,
+          "source": "experimental/helm/charts/katib/ci/values-kubeflow.yaml",
+          "text_preview": "# Istio - enabled for Kubeflow\nistio:\n  enabled: true\n  authorizationPolicy:\n    enabled: true\n    action: ALLOW\n    rules:\n      - from:\n          - source:\n              principals: [\"cluster.local/"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7196300625801086,
+          "source": "https://www.kubeflow.org/events/gsoc-2025/",
+          "text_preview": "Page: Google Summer of Code 2025 | Source: https://www.kubeflow.org/events/gsoc-2025/\nProject 3: Istio CNI and Ambient Mesh\n\nComponents:\n Kubeflow Manifests\nMentors:\n \n`@juliusvonkohout`\n, \n`@kimwnasp"
+        }
+      ]
+    },
+    {
+      "question": "What is the Dex authentication setup in Kubeflow manifests?",
+      "expected_source": "common/dex",
+      "file_type": "yaml",
+      "correct_found": true,
+      "rank": 3,
+      "retrieved_chunks": [
+        {
+          "collection": "code_collection",
+          "distance": 0.7902213931083679,
+          "source": "tests/dex_login_test.py",
+          "text_preview": "# File: tests/dex_login_test.py | Symbol: class:DexSessionManager | Lang: python\n\nclass DexSessionManager:\n    \"\"\"\n    This is a version of the KFPClientManager() which only generates the Dex session "
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.7171474099159241,
+          "source": "README.md",
+          "text_preview": "```sh\n./tests/dex_install.sh\n```\n\nTo connect to your desired identity providers (LDAP, GitHub, Google, Microsoft, OIDC, SAML, GitLab), please take a look at <https://dexidp.io/docs/connectors/oidc/>. "
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.6957935690879822,
+          "source": "common/dex/README.md",
+          "text_preview": "# File: common/dex/README.md | Symbol: heading:Create a Client | Lang: markdown\n\n### Create a Client\n- Client Type: `OpenID Connect`\n- Client ID: `kubeflow-oidc-authservice` (⚠️ Never use a different "
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.6828813552856445,
+          "source": "common/dex/README.md",
+          "text_preview": "# File: common/dex/README.md | Symbol: heading:Final Checks | Lang: markdown\n\n## Final Checks\n- **Review Logs**: Make sure to tail the logs of the Dex, OAuth2 Proxy, and Istio ingress gateway deployme"
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.6812738180160522,
+          "source": "README.md",
+          "text_preview": "```yaml\napiVersion: v1\nkind: ConfigMap\nmetadata:\n  name: dex\ndata:\n  config.yaml: |\n    issuer: https://$KUBEFLOW_INGRESS_URL/dex\n    storage:\n      type: kubernetes\n      config:\n        inCluster: t"
+        }
+      ]
+    },
+    {
+      "question": "How is cert-manager configured in Kubeflow deployments?",
+      "expected_source": "common/cert-manager",
+      "file_type": "yaml",
+      "correct_found": true,
+      "rank": 1,
+      "retrieved_chunks": [
+        {
+          "collection": "code_collection",
+          "distance": 0.7870849370956421,
+          "source": "common/cert-manager/overlays/kubeflow/kustomization.yaml",
+          "text_preview": "# File: common/cert-manager/overlays/kubeflow/kustomization.yaml | Symbol: Kustomization:unknown | Lang: yaml\n\n# Kubeflow-specific cert-manager customizations\n# Includes: kubeflow-issuer (self-signed "
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.7384018301963806,
+          "source": "applications/profiles/upstream/crd/patches/cainjection_in_profiles.yaml",
+          "text_preview": "# File: applications/profiles/upstream/crd/patches/cainjection_in_profiles.yaml | Symbol: CustomResourceDefinition:profiles.kubeflow.org | Lang: yaml\n\n# The following patch adds a directive for certma"
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.7069199681282043,
+          "source": "common/cert-manager/overlays/kubeflow/default-allow-same-namespace.yaml",
+          "text_preview": "# File: common/cert-manager/overlays/kubeflow/default-allow-same-namespace.yaml | Symbol: NetworkPolicy:default-allow-same-namespace-cert-manager | Lang: yaml\n\napiVersion: networking.k8s.io/v1\nkind: N"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7052433490753174,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/operator-guides/installation/",
+          "text_preview": "Page: Installation | Source: https://www.kubeflow.org/docs/components/pipelines/operator-guides/installation/\nDeploying Kubeflow Pipelines in Kubernetes Native API Mode\n\nKubeflow Pipelines can be depl"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7009471654891968,
+          "source": "https://www.kubeflow.org/docs/components/katib/user-guides/installation-options/",
+          "text_preview": "Page: Katib Installation Options | Source: https://www.kubeflow.org/docs/components/katib/user-guides/installation-options/\nKatib with Cert Manager\n\nRun the following command to deploy Katib with \nCer"
+        }
+      ]
+    },
+    {
+      "question": "What Kubernetes resources does the KFP deployment create?",
+      "expected_source": "applications/pipeline",
+      "file_type": "yaml",
+      "correct_found": false,
+      "rank": -1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.7013241052627563,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/reference/kfp-kubernetes/",
+          "text_preview": "Page: Kubernetes Platform-specific Features | Source: https://www.kubeflow.org/docs/components/pipelines/reference/kfp-kubernetes/\nFeedback\n\nWas this page helpful?\nYes\n\nNo\nThank you for your feedback!"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.6543651819229126,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/concepts/component/",
+          "text_preview": "Page: Component | Source: https://www.kubeflow.org/docs/components/pipelines/concepts/component/\nThe Why Behind KFP Components\n\nRunning ML code in a Kubernetes cluster presents many challenges. Some o"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.6510027647018433,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/legacy-v1/installation/localcluster-deployment/",
+          "text_preview": "Page: Local Deployment | Source: https://www.kubeflow.org/docs/components/pipelines/legacy-v1/installation/localcluster-deployment/\n1. Setting up a cluster on K3s\n\nK3s is a fully compliant Kubernetes "
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.643269956111908,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/reference/kfp-kubernetes/",
+          "text_preview": "Page: Kubernetes Platform-specific Features | Source: https://www.kubeflow.org/docs/components/pipelines/reference/kfp-kubernetes/\nIntroduction\n\n# Kubernetes Platform-specific Features\n\nReference docu"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.6413499116897583,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/platform-specific-features/",
+          "text_preview": "Page: Use Platform-Specific Features | Source: https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/platform-specific-features/\nkfp-kubernetes\n\nCurrently, the only KFP SDK pla"
+        }
+      ]
+    },
+    {
+      "question": "How are Kubeflow profiles and namespaces managed?",
+      "expected_source": "profiles",
+      "file_type": "yaml",
+      "correct_found": true,
+      "rank": 1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.8517491221427917,
+          "source": "https://www.kubeflow.org/docs/components/central-dash/profiles/",
+          "text_preview": "Page: Profiles and Namespaces | Source: https://www.kubeflow.org/docs/components/central-dash/profiles/\nIntroduction\n\n# Profiles and Namespaces\n\nAbout Kubeflow Profiles and Namespaces for multi-user i"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8291496634483337,
+          "source": "https://www.kubeflow.org/docs/components/central-dash/profiles/",
+          "text_preview": "Page: Profiles and Namespaces | Source: https://www.kubeflow.org/docs/components/central-dash/profiles/\nWhat is a Kubeflow Profile?\n\nA Kubeflow Profile is a \nKubernetes CRD\n introduced by Kubeflow tha"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8111029863357544,
+          "source": "https://www.kubeflow.org/docs/components/central-dash/profiles/",
+          "text_preview": "Page: Profiles and Namespaces | Source: https://www.kubeflow.org/docs/components/central-dash/profiles/\nManage Profiles\n\nBecause a Profile is a Kubernetes CRD, a cluster administrator can use \n`kubect"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7869522571563721,
+          "source": "https://www.kubeflow.org/docs/components/central-dash/profiles/",
+          "text_preview": "Page: Profiles and Namespaces | Source: https://www.kubeflow.org/docs/components/central-dash/profiles/\nDescribe a Profile\n\nA cluster administrator can describe a specific profile using the following "
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7712851762771606,
+          "source": "https://www.kubeflow.org/docs/components/central-dash/profiles/",
+          "text_preview": "Page: Profiles and Namespaces | Source: https://www.kubeflow.org/docs/components/central-dash/profiles/\nManage Profile Contributors\n\nProfile contributors are defined by the \npresence\n of \nspecific \n`R"
+        }
+      ]
+    },
+    {
+      "question": "What is the Trainer operator in Kubeflow?",
+      "expected_source": "components/trainer",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.8475466966629028,
+          "source": "https://www.kubeflow.org/docs/components/trainer/legacy-v1/overview/",
+          "text_preview": "Page: Overview | Source: https://www.kubeflow.org/docs/components/trainer/legacy-v1/overview/\nIntroduction\n\n# Overview\n\nAn overview of the Training Operator"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.821931779384613,
+          "source": "https://www.kubeflow.org/docs/components/trainer/legacy-v1/getting-started/",
+          "text_preview": "Page: Getting Started | Source: https://www.kubeflow.org/docs/components/trainer/legacy-v1/getting-started/\nIntroduction\n\n# Getting Started\n\nGet started with the Training Operator"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8150737881660461,
+          "source": "https://www.kubeflow.org/docs/components/trainer/overview/",
+          "text_preview": "Page: Overview | Source: https://www.kubeflow.org/docs/components/trainer/overview/\nIntroduction\n\n# Overview\n\nAn overview of Kubeflow Trainer"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.8139949440956116,
+          "source": "https://www.kubeflow.org/docs/components/trainer/legacy-v1/reference/",
+          "text_preview": "Page: Reference | Source: https://www.kubeflow.org/docs/components/trainer/legacy-v1/reference/\nIntroduction\n\n# Reference\n\nReference docs for the Training Operator"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.812128484249115,
+          "source": "https://www.kubeflow.org/docs/components/trainer/operator-guides/",
+          "text_preview": "Page: Operator Guides | Source: https://www.kubeflow.org/docs/components/trainer/operator-guides/\nFeedback\n\nWas this page helpful?\nYes\n\nNo\nThank you for your feedback!\nWe're sorry this page wasn't hel"
+        }
+      ]
+    },
+    {
+      "question": "How do I run a Spark application on Kubeflow?",
+      "expected_source": "components/spark-operator",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.8238358497619629,
+          "source": "https://www.kubeflow.org/docs/components/spark-operator/user-guide/working-with-sparkapplication/",
+          "text_preview": "Page: Working with SparkApplications | Source: https://www.kubeflow.org/docs/components/spark-operator/user-guide/working-with-sparkapplication/\nCreating a New SparkApplication\n\nA \n`SparkApplication`\n"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7882940173149109,
+          "source": "https://www.kubeflow.org/docs/components/spark-operator/user-guide/using-sparkapplication/",
+          "text_preview": "Page: Using SparkApplications | Source: https://www.kubeflow.org/docs/components/spark-operator/user-guide/using-sparkapplication/\nIntroduction\n\n# Using SparkApplications"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7856754064559937,
+          "source": "https://www.kubeflow.org/docs/components/spark-operator/user-guide/working-with-sparkapplication/",
+          "text_preview": "Page: Working with SparkApplications | Source: https://www.kubeflow.org/docs/components/spark-operator/user-guide/working-with-sparkapplication/\nIntroduction\n\n# Working with SparkApplications\n\nWorking"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7752920985221863,
+          "source": "https://www.kubeflow.org/docs/components/spark-operator/getting-started/",
+          "text_preview": "Page: Getting Started | Source: https://www.kubeflow.org/docs/components/spark-operator/getting-started/\nAbout the Service Account for Executor Pods\n\nA Spark executor pod may be configured with a Kube"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7725102305412292,
+          "source": "https://www.kubeflow.org/docs/components/spark-operator/user-guide/notebooks-spark-operator/",
+          "text_preview": "Page: Integration with Kubeflow Notebooks | Source: https://www.kubeflow.org/docs/components/spark-operator/user-guide/notebooks-spark-operator/\nPrerequisites\n\nA running Kubeflow deployment with Noteb"
+        }
+      ]
+    },
+    {
+      "question": "What release versions of Kubeflow are available?",
+      "expected_source": "kubeflow-platform/releases",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.7542054057121277,
+          "source": "https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.4/",
+          "text_preview": "Page: Kubeflow AI reference platform 1.4 | Source: https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.4/\nKubeflow AI reference platform 1.4.0\n\nRelease Date\n2021-10-12\nMedia\nBlog:\n\nKub"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7495830655097961,
+          "source": "https://www.kubeflow.org/docs/started/installing-kubeflow/",
+          "text_preview": "Page: Installing Kubeflow | Source: https://www.kubeflow.org/docs/started/installing-kubeflow/\nPackaged Distributions\n\nPackaged distributions are maintained by various organizations and typically aim "
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7453507781028748,
+          "source": "https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.4/",
+          "text_preview": "Page: Kubeflow AI reference platform 1.4 | Source: https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.4/\nKubeflow AI reference platform 1.4.1\n\nRelease Date\n2021-12-23\nMedia\nBlog:\n\nKub"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7415447235107422,
+          "source": "https://www.kubeflow.org/docs/components/notebooks/overview/",
+          "text_preview": "Page: Overview | Source: https://www.kubeflow.org/docs/components/notebooks/overview/\nIntroduction\n\n# Overview\n\nAn overview of Kubeflow Notebooks\nThis Kubeflow component has \nstable\n status. See the\n\n"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7359061241149902,
+          "source": "https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.6/",
+          "text_preview": "Page: Kubeflow AI reference platform 1.6 | Source: https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.6/\nKubeflow AI reference platform 1.6.1\n\nRelease Date\n2022-10-10\nMedia\nBlog:\n\nKub"
+        }
+      ]
+    },
+    {
+      "question": "How does the KNative/Knative serving work with Kubeflow?",
+      "expected_source": "common/knative",
+      "file_type": "yaml",
+      "correct_found": false,
+      "rank": -1,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.694753110408783,
+          "source": "https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.8/",
+          "text_preview": "Page: Kubeflow AI reference platform 1.8 | Source: https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.8/\nNote\n\nThis information is only for the manifests found in the \nkubeflow/manife"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.694753110408783,
+          "source": "https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.8/",
+          "text_preview": "Page: Kubeflow AI reference platform 1.8 | Source: https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.8/\nNote\n\nThis information is only for the manifests found in the \nkubeflow/manife"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.6887576580047607,
+          "source": "https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.7/",
+          "text_preview": "Page: Kubeflow AI reference platform 1.7 | Source: https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.7/\nNote\n\nThis information is only for the manifests found in the \nkubeflow/manife"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.6698516011238098,
+          "source": "https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.9/",
+          "text_preview": "Page: Kubeflow AI reference platform 1.9 | Source: https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.9/\nNote\n\nThis information is only for the manifests found in the \nkubeflow/manife"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.6698516011238098,
+          "source": "https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.9/",
+          "text_preview": "Page: Kubeflow AI reference platform 1.9 | Source: https://www.kubeflow.org/docs/kubeflow-platform/releases/kubeflow-1.9/\nNote\n\nThis information is only for the manifests found in the \nkubeflow/manife"
+        }
+      ]
+    },
+    {
+      "question": "What testing infrastructure exists in the manifests repo?",
+      "expected_source": "tests",
+      "file_type": "yaml",
+      "correct_found": true,
+      "rank": 3,
+      "retrieved_chunks": [
+        {
+          "collection": "code_collection",
+          "distance": 0.4933173656463623,
+          "source": "proposals/20230323-end-to-end-testing.md",
+          "text_preview": "# File: proposals/20230323-end-to-end-testing.md | Symbol: heading:Alternative solutions considered | Lang: markdown\n\n### Alternative solutions considered\n\n#### Prow\n\nWhile there are some existing tes"
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.4838855266571045,
+          "source": "proposals/20230323-end-to-end-testing.md",
+          "text_preview": "# File: proposals/20230323-end-to-end-testing.md | Symbol: heading:Goal | Lang: markdown\n\n## Goal\n\nEnable the e2e testing for the Manifest repo and leverage it to shorten the manifest testing phase of"
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.45487046241760254,
+          "source": "tests/README.md",
+          "text_preview": "# File: tests/README.md | Symbol: heading:Test Suite | Lang: markdown\n\n### Test Suite\n\nThe e2e tests are completely independent of the underlying K8s cluster, as well\nas the platform of the cluster. T"
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.4536323547363281,
+          "source": "releases/retrospectives/release-1.3.md",
+          "text_preview": "- \\[jbottum] we should consider a list of dependencies and report on which versions we are expecting to develop and test with i.e. istio, knative, kubernetes,\n\n  - \\[yanniszark] SDKs can also have inc"
+        },
+        {
+          "collection": "code_collection",
+          "distance": 0.4533175528049469,
+          "source": "releases/release-1.7/README.md",
+          "text_preview": "# File: releases/release-1.7/README.md | Symbol: heading:TL;DR | Lang: markdown\n\n### TL;DR\n\nThe 1.7 release cycle is proposed as follows\n\n- **Wednesday, Sep 28th 2022**: Week 1 - Release Team is forme"
+        }
+      ]
+    },
+    {
+      "question": "How do I compile a KFP pipeline?",
+      "expected_source": "pipelines/user-guides/core-functions/compile-a-pipeline",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 3,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.764828085899353,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/cli/",
+          "text_preview": "Page: Use the KFP CLI | Source: https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/cli/\nMain functons of the KFP CLI\n\nYou can use the KFP CLI to do the following:\nInstallati"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7640089392662048,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/cli/",
+          "text_preview": "Page: Use the KFP CLI | Source: https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/cli/\nInstallation\n\nThe KFP CLI is installed when you install the KFP SDK: \n`pip install kf"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7589613199234009,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/compile-a-pipeline/",
+          "text_preview": "Page: Compile a Pipeline | Source: https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/compile-a-pipeline/\nIntroduction\n\n# Compile a Pipeline\n\nDefine and compile a basic pipe"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.733507513999939,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/legacy-v1/sdk/build-pipeline/",
+          "text_preview": "Page: Build a Pipeline | Source: https://www.kubeflow.org/docs/components/pipelines/legacy-v1/sdk/build-pipeline/\nBefore you begin\n\nRun the following command to install the Kubeflow Pipelines SDK. If "
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7304818630218506,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/run-a-pipeline/",
+          "text_preview": "Page: Run a Pipeline | Source: https://www.kubeflow.org/docs/components/pipelines/user-guides/core-functions/run-a-pipeline/\nIntroduction\n\n# Run a Pipeline\n\nExecute a pipeline on the KFP backend"
+        }
+      ]
+    },
+    {
+      "question": "What is the architecture of Kubeflow?",
+      "expected_source": "started/architecture",
+      "file_type": "md",
+      "correct_found": true,
+      "rank": 2,
+      "retrieved_chunks": [
+        {
+          "collection": "docs_collection",
+          "distance": 0.7489430904388428,
+          "source": "https://www.kubeflow.org/docs/started/",
+          "text_preview": "Page: Getting Started | Source: https://www.kubeflow.org/docs/started/\nFeedback\n\nWas this page helpful?\nYes\n\nNo\nThank you for your feedback!\nWe're sorry this page wasn't helpful.\nIf you have a moment,"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7481275796890259,
+          "source": "https://www.kubeflow.org/docs/started/architecture/",
+          "text_preview": "Page: Architecture | Source: https://www.kubeflow.org/docs/started/architecture/\nKubeflow Ecosystem\n\nThe following diagram gives an overview of the Kubeflow Ecosystem and how it relates to the wider\nK"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.741215705871582,
+          "source": "https://www.kubeflow.org/docs/started/introduction/",
+          "text_preview": "Page: Introduction | Source: https://www.kubeflow.org/docs/started/introduction/\nIntroduction\n\n# Introduction\n\nAn introduction to Kubeflow"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7279958128929138,
+          "source": "https://www.kubeflow.org/docs/components/pipelines/legacy-v1/introduction/",
+          "text_preview": "Page: Introduction | Source: https://www.kubeflow.org/docs/components/pipelines/legacy-v1/introduction/\nIntroduction\n\n# Introduction\n\nAn introduction to the goals and main concepts of Kubeflow Pipelin"
+        },
+        {
+          "collection": "docs_collection",
+          "distance": 0.7274847626686096,
+          "source": "https://www.kubeflow.org/docs/started/introduction/",
+          "text_preview": "Page: Introduction | Source: https://www.kubeflow.org/docs/started/introduction/\nKubeflow Video Introduction\n\nWatch the following video which provides an introduction to Kubeflow."
+        }
+      ]
+    }
+  ]
+}

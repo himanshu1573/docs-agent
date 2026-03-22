@@ -1,0 +1,23 @@
+# Groq is configured through kagent's OpenAI-compatible ModelConfig path.
+apiVersion: v1
+kind: Secret
+metadata:
+  name: groq-api-secret
+type: Opaque
+stringData:
+  GROQ_API_KEY: "<set-me>"
+---
+apiVersion: kagent.dev/v1alpha2
+kind: ModelConfig
+metadata:
+  name: groq-llama
+spec:
+  model: llama-3.1-8b-instant
+  provider: OpenAI
+  apiKeySecret: groq-api-secret
+  apiKeySecretKey: GROQ_API_KEY
+  openAI:
+    baseUrl: https://api.groq.com/openai/v1
+    temperature: "0.1"
+    maxTokens: 1024
+    timeout: 30

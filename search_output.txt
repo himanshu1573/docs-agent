@@ -1,0 +1,74 @@
+INFO:Connected to Milvus at localhost:19530
+INFO:Embedding client initialized with model: sentence-transformers/all-MiniLM-L6-v2
+INFO:Embedding query...
+INFO:Loading local model: sentence-transformers/all-MiniLM-L6-v2
+INFO:Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+INFO:Use pytorch device_name: mps
+INFO:Model loaded successfully.
+INFO:Embedded batch 1/1 (1 texts)
+INFO:Search returned 10 results.
+INFO:Search returned 10 results.
+
+================================================================================
+SEARCH RESULTS FOR: 'What is Katib?'
+================================================================================
+
+[1] 📄 TEXT ONLY | Score: 0.6299
+📍 Location: Overview > Next steps
+🔗 Source:   https://www.kubeflow.org/docs/components/katib/overview/
+📝 Excerpt:  Page: Overview | Source: https://www.kubeflow.org/docs/components/katib/overview/ Next steps  Follow  the installation guide  to deploy Katib. Run examples from  getting started guide ....
+----------------------------------------
+
+[2] 📄 TEXT ONLY | Score: 0.6227
+📍 Location: Installation > Installing Python SDK
+🔗 Source:   https://www.kubeflow.org/docs/components/katib/installation/
+📝 Excerpt:  Page: Installation | Source: https://www.kubeflow.org/docs/components/katib/installation/ Installing Python SDK  Katib  implements Python SDK  to simplify creation of Katib Experiments for Data Scientists. Run the following command to install the latest stable release of Katib SDK: `pip install -U kubeflow-katib ` Run the following command to install the latest changes of Katib SDK: `pip install git+https://github.com/kubeflow/katib.git@master#subdirectory=sdk/python/v1beta1 ` Otherwise, you can...
+----------------------------------------
+
+[3] 📄 TEXT ONLY | Score: 0.6210
+📍 Location: Katib Architecture > Introduction
+🔗 Source:   https://www.kubeflow.org/docs/components/katib/reference/architecture/
+📝 Excerpt:  Page: Katib Architecture | Source: https://www.kubeflow.org/docs/components/katib/reference/architecture/ Introduction  # Katib Architecture  How does Katib work? This page describes Katib concepts and architectures....
+----------------------------------------
+
+[4] 📄 TEXT ONLY | Score: 0.6142
+📍 Location: Getting Started > Introduction
+🔗 Source:   https://www.kubeflow.org/docs/components/katib/getting-started/
+📝 Excerpt:  Page: Getting Started | Source: https://www.kubeflow.org/docs/components/katib/getting-started/ Introduction  # Getting Started  Get started with Katib This guide describes how to get started with Katib and run a few examples....
+----------------------------------------
+
+[5] 📄 TEXT ONLY | Score: 0.6122
+📍 Location: Overview > Introduction
+🔗 Source:   https://www.kubeflow.org/docs/components/katib/overview/
+📝 Excerpt:  Page: Overview | Source: https://www.kubeflow.org/docs/components/katib/overview/ Introduction  # Overview  An overview for Katib...
+----------------------------------------
+
+[6] 📄 TEXT ONLY | Score: 0.6066
+📍 Location: Installation > Next steps
+🔗 Source:   https://www.kubeflow.org/docs/components/katib/installation/
+📝 Excerpt:  Page: Installation | Source: https://www.kubeflow.org/docs/components/katib/installation/ Next steps  Run your first Katib Experiment by following the  Getting Started guide . Learn about various options to  install Katib control plane components ....
+----------------------------------------
+
+[7] 📄 TEXT ONLY | Score: 0.5995
+📍 Location: Installation > Installing Katib
+🔗 Source:   https://www.kubeflow.org/docs/components/katib/installation/
+📝 Excerpt:  Page: Installation | Source: https://www.kubeflow.org/docs/components/katib/installation/ Installing Katib  You need to install Katib control plane and Python SDK to create Katib Experiments....
+----------------------------------------
+
+[8] 📄 TEXT ONLY | Score: 0.5957
+📍 Location: Katib Installation Options > Katib on OpenShift
+🔗 Source:   https://www.kubeflow.org/docs/components/katib/user-guides/installation-options/
+📝 Excerpt:  Page: Katib Installation Options | Source: https://www.kubeflow.org/docs/components/katib/user-guides/installation-options/ Katib on OpenShift  Run the following command to deploy Katib on  OpenShift  v4.4+: `kubectl apply -k "github.com/kubeflow/katib.git/manifests/v1beta1/installs/katib-openshift?ref=master" ` This installation uses OpenShift service controller instead of Katib certificate generator to provision Katib webhooks certificates....
+----------------------------------------
+
+[9] 📄 TEXT ONLY | Score: 0.5949
+📍 Location: Kubeflow Katib > Introduction
+🔗 Source:   https://www.kubeflow.org/docs/components/katib/
+📝 Excerpt:  Page: Kubeflow Katib | Source: https://www.kubeflow.org/docs/components/katib/ Introduction  # Kubeflow Katib  Documentation for Kubeflow Katib Overview An overview for Katib Installation How to install Katib Getting Started Get started with Katib User Guides User guides for Katib Reference Reference docs for Katib...
+----------------------------------------
+
+[10] 📄 TEXT ONLY | Score: 0.5942
+📍 Location: Installation > Introduction
+🔗 Source:   https://www.kubeflow.org/docs/components/katib/installation/
+📝 Excerpt:  Page: Installation | Source: https://www.kubeflow.org/docs/components/katib/installation/ Introduction  # Installation  How to install Katib This guide describes how to install Katib on your Kubernetes cluster....
+----------------------------------------

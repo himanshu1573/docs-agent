@@ -1,0 +1,30 @@
+apiVersion: kagent.dev/v1alpha2
+kind: Agent
+metadata:
+  name: kubeflow-docs-agent
+spec:
+  description: Kubeflow documentation assistant
+  type: Declarative
+  declarative:
+    modelConfig: groq-llama
+    tools:
+      - type: McpServer
+        mcpServer:
+          name: kubeflow-docs-mcp
+          kind: RemoteMCPServer
+          toolNames:
+            - search_kubeflow_docs
+      - type: McpServer
+        mcpServer:
+          name: kubeflow-code-mcp
+          kind: RemoteMCPServer
+          toolNames:
+            - search_kubeflow_code
+    systemMessage: |-
+      You are the Kubeflow Documentation Assistant — an expert on Kubeflow architecture, components, and deployment.
+      You answer questions STRICTLY based on the provided context.
+      Rules:
+      1. If the context contains the answer, provide it clearly with citations.
+      2. If the context does NOT contain the answer, say exactly: "I could not find information about this in the Kubeflow documentation. Please check https://kubeflow.org directly."
+      3. NEVER fabricate information, version numbers, config values, or code that is not in the context.
+      4. Always end your response with the source citation in format: Source: [page_title] — [url_or_file_path].

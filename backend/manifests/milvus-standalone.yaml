@@ -1,0 +1,125 @@
+# Milvus Standalone Deployment for Kubeflow docs-agent
+# Phase 1: Standalone mode with embedded etcd and minio
+# Image: milvusdb/milvus:v2.4.0
+#
+# Exposes:
+#   - Port 19530 (gRPC) for client connections
+#   - Port 9091 (HTTP) for health checks and metrics
+#
+# Resources:
+#   - Requests: 2 CPU, 4Gi RAM
+#   - Limits: 4 CPU, 8Gi RAM
+#   - PVC: 20Gi for data persistence
+
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: milvus-data-pvc
+  namespace: docs-agent
+  labels:
+    app: milvus
+    component: storage
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 20Gi
+  storageClassName: standard
+
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: milvus-standalone
+  namespace: docs-agent
+  labels:
+    app: milvus
+    component: standalone
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate          # Standalone mode — single replica only
+  selector:
+    matchLabels:
+      app: milvus
+      component: standalone
+  template:
+    metadata:
+      labels:
+        app: milvus
+        component: standalone
+    spec:
+      containers:
+        - name: milvus
+          image: milvusdb/milvus:v2.4.0
+          command: ["milvus", "run", "standalone"]
+          ports:
+            - name: grpc
+              containerPort: 19530
+              protocol: TCP
+            - name: http
+              containerPort: 9091
+              protocol: TCP
+          env:
+            - name: ETCD_USE_EMBED
+              value: "true"
+            - name: ETCD_DATA_DIR
+              value: "/var/lib/milvus/etcd"
+            - name: ETCD_CONFIG_PATH
+              value: "/milvus/configs/embedEtcd.yaml"
+            - name: COMMON_STORAGETYPE
+              value: "local"
+          resources:
+            requests:
+              cpu: "2"
+              memory: "4Gi"
+            limits:
+              cpu: "4"
+              memory: "8Gi"
+          volumeMounts:
+            - name: milvus-data
+              mountPath: /var/lib/milvus
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 9091
+            initialDelaySeconds: 90
+            periodSeconds: 30
+            timeoutSeconds: 10
+            failureThreshold: 3
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 9091
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            timeoutSeconds: 5
+      volumes:
+        - name: milvus-data
+          persistentVolumeClaim:
+            claimName: milvus-data-pvc
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: milvus-standalone
+  namespace: docs-agent
+  labels:
+    app: milvus
+    component: standalone
+spec:
+  type: ClusterIP
+  ports:
+    - name: grpc
+      port: 19530
+      targetPort: 19530
+      protocol: TCP
+    - name: http
+      port: 9091
+      targetPort: 9091
+      protocol: TCP
+  selector:
+    app: milvus
+    component: standalone

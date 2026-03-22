@@ -1,0 +1,10 @@
+# Kagent does not define standalone Tool CRDs for MCP. We use a second
+# RemoteMCPServer reference to the same endpoint so the Agent can expose a
+# separate code-oriented tool name with clear intent boundaries.
+apiVersion: kagent.dev/v1alpha2
+kind: RemoteMCPServer
+metadata:
+  name: kubeflow-code-mcp
+spec:
+  description: Kubeflow code MCP server for manifest and code retrieval
+  url: http://mcp-server:8083/mcp

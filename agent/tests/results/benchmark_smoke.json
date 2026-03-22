@@ -1,0 +1,72 @@
+{
+  "total_questions": 1,
+  "average_assertion_recall": 0.0,
+  "results": [
+    {
+      "id": 1,
+      "question": "What is the high-level architecture of the Kubeflow Docs Agent?",
+      "category": "Architecture",
+      "difficulty": "Easy",
+      "intent": "docs",
+      "assertion_recall": 0.0,
+      "confidence": 0.9343487760225931,
+      "answer": "LLM generation is temporarily unavailable, so I am returning the top grounded context snippets instead.\n\n[1] Google Summer of Code 2026\nPage: Google Summer of Code 2026 | Source: https://www.kubeflow.org/events/upcoming-events/gsoc-2026/ Project 1: Agentic RAG on Kubeflow (Expansion of kubeflow/docs-agent)\n\nComponents:\n Kubeflow Pipelines (KFP), KServe, Manifests (Deployment/Infra), LLM Agents\nMentors:\n @chasecadet, @tarekabouzeid (Tarek Abouzeid - Kubeflow Platform)\nContributor:\n Details:\nProject Overview & Scope:\n This project aims to evolve the existing kubeflow/docs-agent from a simple retrieval tool into a robust Reference Architecture for Agentic RAG on Kubeflow. Currently, the tool performs basic lookups. The GSoC contributor will upgrade this to an agentic workflow that can intelligently parse\nSource: Google Summer of Code 2026 \u2014 https://www.kubeflow.org/events/upcoming-events/gsoc-2026/\n\n[2] Google Summer of Code 2026\nPage: Google Summer of Code 2026 | Source: https://www.kubeflow.org/events/upcoming-events/gsoc-2026/\nProject 1: Agentic RAG on Kubeflow (Expansion of kubeflow/docs-agent)\nSource: Google Summer of Code 2026 \u2014 https://www.kubeflow.org/events/upcoming-events/gsoc-2026/\n\n[3] Architecture\nPage: Architecture | Source: https://www.kubeflow.org/docs/started/architecture/\nKubeflow Ecosystem\n\nThe following diagram gives an overview of the Kubeflow Ecosystem and how it relates to the wider\nKubernetes and AI landscape. Kubeflow builds on \nKubernetes\n as a system for\ndeploying, scaling, and managing AI platforms.\nSource: Architecture \u2014 https://www.kubeflow.org/docs/started/architecture/",
+      "ground_truth": "The Kubeflow Docs Agent is a RAG-powered documentation assistant with four main components: (1) A conversational frontend UI, (2) An API server layer (WebSocket and HTTPS), (3) Kubeflow Pipelines for ETL/data ingestion, and (4) Milvus vector database for similarity search. The LLM inference is handled by KServe with vLLM backend using the Llama 3.1-8B model.",
+      "key_assertions": [
+        "Must mention RAG (Retrieval-Augmented Generation)",
+        "Must mention Milvus as the vector database",
+        "Must mention KServe for LLM inference",
+        "Must mention Kubeflow Pipelines for ETL",
+        "Must mention both WebSocket and HTTPS API options"
+      ],
+      "hallucination_traps": "The system does NOT use OpenAI API directly; it uses a self-hosted Llama model via KServe. It does NOT use Pinecone or Weaviate for vector storage.",
+      "sources": [
+        {
+          "title": "Google Summer of Code 2026",
+          "url_or_path": "https://www.kubeflow.org/events/upcoming-events/gsoc-2026/",
+          "score": 0.9573,
+          "collection": "docs"
+        },
+        {
+          "title": "Architecture",
+          "url_or_path": "https://www.kubeflow.org/docs/started/architecture/",
+          "score": 0.9054,
+          "collection": "docs"
+        },
+        {
+          "title": "Overview",
+          "url_or_path": "https://www.kubeflow.org/docs/components/sdk/overview/",
+          "score": 0.9011,
+          "collection": "docs"
+        },
+        {
+          "title": "Kubeflow",
+          "url_or_path": "https://www.kubeflow.org/",
+          "score": 0.8879,
+          "collection": "docs"
+        }
+      ],
+      "retrieval_metadata": {
+        "collections_queried": [
+          "docs_collection"
+        ],
+        "total_chunks_retrieved": 5,
+        "retrieval_time_ms": 32641
+      },
+      "generation_metadata": {
+        "model": "llama-3.1-8b-instant",
+        "tokens_used": 430,
+        "latency_ms": 0,
+        "degraded": true,
+        "streamed": false
+      },
+      "context_blocks": [
+        "[1] DOCS\nTitle: Google Summer of Code 2026\nHeadingOrSymbol: Project 1: Agentic RAG on Kubeflow (Expansion of kubeflow/docs-agent)\nSource: https://www.kubeflow.org/events/upcoming-events/gsoc-2026/\nScore: 0.9573\nContent:\nPage: Google Summer of Code 2026 | Source: https://www.kubeflow.org/events/upcoming-events/gsoc-2026/ Project 1: Agentic RAG on Kubeflow (Expansion of kubeflow/docs-agent)\n\nComponents:\n Kubeflow Pipelines (KFP), KServe, Manifests (Deployment/Infra), LLM Agents\nMentors:\n @chasecadet, @tarekabouzeid (Tarek Abouzeid - Kubeflow Platform)\nContributor:\n Details:\nProject Overview & Scope:\n This project aims to evolve the existing kubeflow/docs-agent from a simple retrieval tool into a robust Reference Architecture for Agentic RAG on Kubeflow. Currently, the tool performs basic lookups. The GSoC contributor will upgrade this to an agentic workflow that can intelligently parse user questions, access the Kubeflow Git repository and Reference Platform Architecture as tools, and provide cited, technical answers. The core goal is \u201cDogfooding\u201d: We want to use Kubeflow to build the AI that helps users learn Kubeflow.\nKey Deliverables (GSoC Scope):\nAgentic Architecture:\n Implement an agent (using frameworks like LangGraph or Kagent) running on Kubeflow that can query specialized indices (Documentation, GitHub Issues, Platform Architecture).\nIngestion Pipelines:\n Build reusable Kubeflow Pipelines (KFP) to scrape, chunk, and index \u201cGolden Data\u201d from our reference architectures, establishing a best-practice pattern for data handling.\nLocal Serving via KServe:\n Demonstrate how to serve the agent\u2019s LLM (e.g., Llama 3) using KServe on the cluster, utilizing Scale-to-Zero to handle bursty workloads efficiently.\nDeployment Reference:\n Create the Terraform/Manifests required to deploy this entire stack on Oracle Cloud Infrastructure (OCI), serving as a reproducible reference for the community.\nFuture Vision (Context for the Contributor):\n While beyond the immediate GSoC scope, this project lays the foundation for advanced capabilities:\nFine-Tuning & Routing:\n Future iterations will use KFP to fine-tune specialized \u201cRouter\u201d models that direct queries to specific agents.\nSecurity (MCP & Istio):\n We envision integrating the Model Context Protocol (MCP) and using Istio sidecars to secure agent-to-tool communication.\nThe GSoC contributor is building the bedrock layer that these future innovations will stand upon.\nCommunity Value:\n\u201cGolden Data\u201d Standard:\n By curating the data for this agent, we will identify gaps in our documentation and create a trusted dataset of \u201cverified\u201d configurations that the community can use to benchmark their own internal platforms.\nHelm Alignment:\n This project will validate the new community Helm charts by acting as a \u201cconsumer,\u201d providing feedback on their ease of deployment in a complex GenAI stack.\nPlatform Alignment:\n We will work closely with Tarek Abouzeid to align with the Kubeflow Platform Documentation. The project must clearly separate Core Kubeflow Services (portable) from Cloud-Specific Adapters (OCI), ensuring the agentic architecture remains portable for any user.\nIdeas and references:\nCurrent Repo: \nkubeflow/docs-agent\nPlatform Standards: \nKubeflow Platform Docs\nInfrastructure: \nTerraform OCI Provider Docs\nDifficulty:\n Hard\nSize:\n 350 hours\nSkills Required/Preferred:\nPython (Backend, Agent logic)\nKubeflow (Pipelines, KServe)\nGenAI/LLM Ops (RAG, Vector Databases)\nInfrastructure (Terraform, Docker, Kubernetes)\nCommunication (Ability to document architectural decisions clearly)",
+        "[2] DOCS\nTitle: Google Summer of Code 2026\nHeadingOrSymbol: Project 1: Agentic RAG on Kubeflow (Expansion of kubeflow/docs-agent)\nSource: https://www.kubeflow.org/events/upcoming-events/gsoc-2026/\nScore: 0.9404\nContent:\nPage: Google Summer of Code 2026 | Source: https://www.kubeflow.org/events/upcoming-events/gsoc-2026/\nProject 1: Agentic RAG on Kubeflow (Expansion of kubeflow/docs-agent)",
+        "[3] DOCS\nTitle: Architecture\nHeadingOrSymbol: Kubeflow Ecosystem\nSource: https://www.kubeflow.org/docs/started/architecture/\nScore: 0.9054\nContent:\nPage: Architecture | Source: https://www.kubeflow.org/docs/started/architecture/\nKubeflow Ecosystem\n\nThe following diagram gives an overview of the Kubeflow Ecosystem and how it relates to the wider\nKubernetes and AI landscape. Kubeflow builds on \nKubernetes\n as a system for\ndeploying, scaling, and managing AI platforms.",
+        "[4] DOCS\nTitle: Overview\nHeadingOrSymbol: What is Kubeflow SDK?\nSource: https://www.kubeflow.org/docs/components/sdk/overview/\nScore: 0.9011\nContent:\nPage: Overview | Source: https://www.kubeflow.org/docs/components/sdk/overview/\nWhat is Kubeflow SDK?\n\nThe Kubeflow SDK is a set of unified Pythonic APIs that let you run any AI workload at any scale \u2013 without the need to learn Kubernetes. It provides simple and consistent APIs across the Kubeflow ecosystem, enabling users to focus on building AI applications rather than managing complex infrastructure.\nKubeflow SDK Benefits\nUnified Experience: Single SDK to interact with multiple Kubeflow projects through consistent Python APIs\nSimplified AI Workloads: Abstract away Kubernetes complexity and work effortlessly across all Kubeflow projects using familiar Python APIs\nBuilt for Scale: Seamlessly scale any AI workload \u2014 from local laptop to large-scale production cluster with thousands of GPUs using the same APIs.\nRapid Iteration: Reduced friction between development and production environments\nLocal Development: First-class support for local development without a Kubernetes cluster requiring only pip installation",
+        "[5] DOCS\nTitle: Kubeflow\nHeadingOrSymbol: What is Kubeflow?\nSource: https://www.kubeflow.org/\nScore: 0.8879\nContent:\nPage: Kubeflow | Source: https://www.kubeflow.org/\nWhat is Kubeflow?\n\nKubeflow is the foundation of tools for AI Platforms on Kubernetes.\nAI platform teams can build on top of Kubeflow by using each project independently or deploying the\nentire AI reference platform to meet their specific needs. The Kubeflow AI reference platform is\ncomposable, modular, portable, and scalable, backed by an \necosystem\n of Kubernetes-native\n\nprojects\n for each stage of\n\nthe AI lifecycle\n.\nDeploy Kubeflow\n anywhere you run \nKubernetes."
+      ]
+    }
+  ]
+}

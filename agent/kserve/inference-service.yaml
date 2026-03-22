@@ -1,0 +1,49 @@
+apiVersion: serving.kserve.io/v1beta1
+kind: InferenceService
+metadata:
+  name: kubeflow-rag-agent
+spec:
+  predictor:
+    containers:
+      - name: rag-agent
+        image: ghcr.io/kubeflow/docs-agent:phase2-latest
+        command: ["python", "-m", "agent.core.server"]
+        ports:
+          - containerPort: 8080
+        env:
+          - name: API_SERVER_PORT
+            value: "8080"
+          - name: MILVUS_HOST
+            value: milvus-standalone
+          - name: MILVUS_PORT
+            value: "19530"
+          - name: EMBEDDING_MODEL
+            value: sentence-transformers/all-MiniLM-L6-v2
+          - name: LLM_MODEL
+            value: llama-3.1-8b-instant
+          - name: LLM_TEMPERATURE
+            value: "0.1"
+          - name: GROQ_API_KEY
+            valueFrom:
+              secretKeyRef:
+                name: groq-api-secret
+                key: GROQ_API_KEY
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 8080
+          initialDelaySeconds: 15
+          periodSeconds: 10
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 8080
+          initialDelaySeconds: 30
+          periodSeconds: 20
+        resources:
+          requests:
+            cpu: "500m"
+            memory: "1Gi"
+          limits:
+            cpu: "2"
+            memory: "4Gi"
